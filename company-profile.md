@@ -21,7 +21,3 @@ The case uses three evidence groups:
 Recruitment practices may differ by geography, role, programme and date. The presence of a tool in one privacy notice should not be taken as evidence that it is used for every applicant or vacancy.
 
 This case is based on public documentary evidence. It does not involve access to Unilever's internal systems, applicant records or confidential recruitment data.
-
-## Researcher's observations
-
-Complete this section after reviewing the source material. Keep personal interpretations separate from facts reported by Unilever or other sources. Add observations about the relevance of this case to AI-integrated HR practices, trust, resistance and employee outcomes.
