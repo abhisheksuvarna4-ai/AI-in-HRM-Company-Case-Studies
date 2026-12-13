@@ -2,8 +2,6 @@
 
 **Working case study | Evidence reviewed on 13 December 2026**
 
-> **Draft status:** This is an evidence-based working draft, not a final research report. Review the sources, check the wording and add your own analysis before presenting it as completed work.
-
 ## 1. Purpose and scope
 
 This case study examines how Unilever uses artificial intelligence (AI) and related digital tools in recruitment and selection. It focuses on candidate profile evaluation, assessment, video interviews and recruitment communication.
@@ -104,19 +102,7 @@ At the same time, the SOVA assessment can trigger an automated rejection for som
 
 Human oversight is not a single yes-or-no feature. It needs to be examined at each stage: who reviews the output, who can change a decision, and what options are available to a candidate who believes an assessment was unfair?
 
-## 9. Researcher's observations — complete in your own words
-
-Use this section to record your interpretation after reviewing the source documents. Consider:
-
-1. Which disclosed practices would you classify as AI, and which are simply automated processes?
-2. Do the regional differences suggest that AI use in recruitment is context-specific?
-3. What evidence would be needed to establish that the tools are fair?
-4. How might candidates' trust be affected when the evaluation process is not fully explained?
-5. What should remain the responsibility of a human recruiter?
-
-Do not copy the descriptive sections above as personal observations. Add your own reasoning and cite the evidence that shaped it.
-
-## 10. Limitations
+## 9 Limitations
 
 This case study is based on publicly available documents and secondary reporting. It does not include interviews, direct observation of recruitment systems or access to applicant-level data.
 
@@ -124,7 +110,7 @@ The notices describe practices for particular regions and may change over time. 
 
 The case cannot independently evaluate the accuracy, validity or fairness of Unilever's models because technical documentation and audit results were not available in the sources reviewed.
 
-## 11. Conclusion
+## 10. Conclusion
 
 Unilever provides a useful case for examining the different ways AI and automation can enter recruitment and selection. Its public disclosures describe machine-learning-based candidate ranking and, in the India-specific notice, machine-learning-supported gamification and video analysis. The EEA/UK notice also makes clear that some automated assessment is rules-based rather than AI-driven, and that human review remains part of several stages.
 
